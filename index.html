@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daraksha Anam – Portfolio</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Daraksha Anam – Portfolio">
+<meta property="og:description" content="AI Video Creator · AI Video Editor · AI Web Developer">
+<meta property="og:url" content="https://khandarksha01-ctrl.github.io/portfolio/">
+<meta property="og:image" content="https://khandarksha01-ctrl.github.io/portfolio/images/og-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Daraksha Anam: AI video generation, AI video editing and Claude animation, and websites built with AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#d5cce5;--card:#e9e3f2;--line:#bfb2d6;--ink:#1d1333;--mut:#463c5e;--peach:#a8174f;--pink:#c2185b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+main{max-width:480px;margin:0 auto;padding:36px 20px 40px}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:#a8174f}
+.hero{text-align:center;display:flex;flex-direction:column;align-items:center}
+.hero svg{width:230px;height:230px}
+.hero h1{font-size:32px;margin-top:12px}
+.role{margin:8px 0 0;font-weight:600;color:var(--peach)}
+.lead{margin:12px 0 0;color:var(--mut);max-width:22em}
+.chip{margin-top:14px;font-size:13px;background:#c4b8da;color:#241a3b;border-radius:999px;padding:5px 12px}
+nav{display:grid;gap:12px;margin-top:28px}
+nav a{display:block;text-decoration:none;font-weight:600;padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+nav a:first-child{background:#3b2370;color:#fff;border-color:#3b2370;font-weight:700}
+section{margin-top:48px}
+h2{font-size:26px}
+.sub{margin:6px 0 0;color:var(--mut);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.vc{display:block;text-decoration:none;color:var(--ink)}
+.vt{aspect-ratio:9/13;border-radius:14px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.vt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vt .pl{position:relative}
+.vt .tg{z-index:1;padding:3px 8px;border-radius:999px;background:rgba(20,12,36,.55);color:#fff!important}
+.vt .tg{position:absolute;top:10px;left:12px;font-size:12px;font-weight:600}
+.pl{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;color:#211638}
+.vn{font-size:14px;font-weight:600;margin-top:8px;line-height:1.3}
+.more{display:block;text-align:center;margin-top:16px;color:var(--ink);text-decoration:none;font-weight:600;padding:14px;border-radius:14px;border:1px solid var(--line)}
+.web{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-top:16px}
+.web iframe{display:block;width:100%;height:620px;border:1px solid var(--line);border-radius:12px;background:#10281c}
+.web h3{font-size:20px;margin-top:14px}
+.web p{margin:4px 0 0;color:var(--mut)}
+.job{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:14px}
+.job .when{font-size:13px;font-weight:600;color:var(--peach)}
+.job h3{font-size:19px;margin-top:4px}
+.job .org{font-size:14px;color:var(--mut)}
+.job p{margin:8px 0 0;font-size:15px}
+.soc{display:flex;justify-content:center;gap:14px;margin-top:40px}
+.soc a{width:48px;height:48px;border-radius:50%;background:#3b2370;color:#fff;display:grid;place-items:center;text-decoration:none;font:700 15px "Space Grotesk",sans-serif}
+footer{text-align:center;font-size:13px;color:var(--mut);margin-top:22px}
+.mail{text-align:center;margin:14px 0 0;font-size:14px;color:var(--mut)}
+.note{margin:28px 0 0;font-size:13px;color:var(--mut);text-align:center}
+@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:-14}}
+@keyframes blink{0%,70%{opacity:.35}85%{opacity:1}100%{opacity:.35}}
+@keyframes glow{from{opacity:.1}to{opacity:.35}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.p{stroke-dasharray:14 100;stroke-dashoffset:-14;animation:run 2.4s linear infinite}
+.e{opacity:.35;animation:blink 2.4s linear infinite}
+.p1,.e1{animation-delay:.6s}.p2,.e2{animation-delay:1.2s}.p3,.e3{animation-delay:1.8s}
+.halo{animation:glow 1.2s ease-in-out infinite alternate}
+.orb{animation:spin 40s linear infinite;transform-origin:120px 120px}
+.orb2{animation:spin 6s linear infinite reverse;transform-origin:120px 120px}
+@media(prefers-reduced-motion:reduce){.p,.e,.halo,.orb,.orb2{animation:none}.p{stroke-dashoffset:0;stroke-dasharray:none;opacity:.6}.e{opacity:1}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<div class="hero">
+<svg viewBox="0 0 240 240" role="img" aria-label="Animated AI chip with signals running along circuit lines">
+<g class="orb"><circle cx="120" cy="120" r="112" fill="none" stroke="#9e8fc0" stroke-width="1.5" stroke-dasharray="2 8"/></g>
+<g class="orb2"><circle cx="120" cy="120" r="100" fill="none" stroke="#6d4bd1" stroke-width="2" stroke-dasharray="60 568" stroke-linecap="round" opacity=".7"/></g>
+<g fill="none" stroke="#b3a5cf" stroke-width="2" stroke-linejoin="round"><path d="M105 85V55H70V35"/><path d="M135 85V45H175V28"/><path d="M155 105H190V75H214"/><path d="M155 135H200V162"/><path d="M135 155V190H170V212"/><path d="M105 155V185H60V206"/><path d="M85 120H45V95H24"/><path d="M85 140H35V172"/></g>
+<g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path class="p p0" d="M105 85V55H70V35" pathLength="100" stroke="#c2185b"/><path class="p p1" d="M135 85V45H175V28" pathLength="100" stroke="#e0457b"/><path class="p p2" d="M155 105H190V75H214" pathLength="100" stroke="#6d4bd1"/><path class="p p3" d="M155 135H200V162" pathLength="100" stroke="#1a9c9c"/><path class="p p0" d="M135 155V190H170V212" pathLength="100" stroke="#c2185b"/><path class="p p1" d="M105 155V185H60V206" pathLength="100" stroke="#e0457b"/><path class="p p2" d="M85 120H45V95H24" pathLength="100" stroke="#6d4bd1"/><path class="p p3" d="M85 140H35V172" pathLength="100" stroke="#1a9c9c"/></g>
+<circle class="e e0" cx="70" cy="35" r="4" fill="#c2185b"/><circle class="e e1" cx="175" cy="28" r="4" fill="#e0457b"/><circle class="e e2" cx="214" cy="75" r="4" fill="#6d4bd1"/><circle class="e e3" cx="200" cy="162" r="4" fill="#1a9c9c"/><circle class="e e0" cx="170" cy="212" r="4" fill="#c2185b"/><circle class="e e1" cx="60" cy="206" r="4" fill="#e0457b"/><circle class="e e2" cx="24" cy="95" r="4" fill="#6d4bd1"/><circle class="e e3" cx="35" cy="172" r="4" fill="#1a9c9c"/>
+<g stroke="#9d8cc0" stroke-width="2"><line x1="95" y1="85" x2="95" y2="79"/><line x1="95" y1="155" x2="95" y2="161"/><line x1="85" y1="95" x2="79" y2="95"/><line x1="155" y1="95" x2="161" y2="95"/><line x1="110" y1="85" x2="110" y2="79"/><line x1="110" y1="155" x2="110" y2="161"/><line x1="85" y1="110" x2="79" y2="110"/><line x1="155" y1="110" x2="161" y2="110"/><line x1="130" y1="85" x2="130" y2="79"/><line x1="130" y1="155" x2="130" y2="161"/><line x1="85" y1="130" x2="79" y2="130"/><line x1="155" y1="130" x2="161" y2="130"/><line x1="145" y1="85" x2="145" y2="79"/><line x1="145" y1="155" x2="145" y2="161"/><line x1="85" y1="145" x2="79" y2="145"/><line x1="155" y1="145" x2="161" y2="145"/></g>
+<rect class="halo" x="77" y="77" width="86" height="86" rx="18" fill="#c2185b" opacity=".16"/>
+<rect x="85" y="85" width="70" height="70" rx="12" fill="#3b2370" stroke="#c2185b" stroke-width="2.5"/>
+<rect x="95" y="95" width="50" height="50" rx="8" fill="none" stroke="#6d55a3" stroke-width="1"/>
+<text x="120" y="129" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#fff">AI</text>
+</svg>
+<h1>Daraksha Anam</h1>
+<p class="role">AI Video Creator · AI Video Editor · AI Web Developer</p>
+<p class="lead">I turn ideas into scroll-stopping videos and working websites, with AI at every step.</p>
+<span class="chip">Amravati, India</span>
+</div>
+
+<nav aria-label="Work">
+<a href="#gen">AI Video Generation</a>
+<a href="#edit">AI Video Editing &amp; Claude Animation</a>
+<a href="#web">AI Websites &amp; Apps</a>
+</nav>
+
+<section id="gen">
+<h2>AI Video Generation</h2>
+<p class="sub">Videos made from scratch with AI tools.</p>
+<div class="grid" id="g1"></div>
+<a class="more" href="https://drive.google.com/drive/folders/1U_ROr1rHbrj_cHzGznVgBK6juFgsNdM6" target="_blank" rel="noopener">More AI reels</a>
+</section>
+
+<section id="edit">
+<h2>AI Video Editing &amp; Claude Animation</h2>
+<p class="sub">An animated series for an Ayurvedic clinic, made with Claude.</p>
+<div class="grid" id="g2"></div>
+<a class="more" href="https://drive.google.com/drive/folders/1oKDxt-mydpWHJx-qHlZI2vWKzYKJzgJi" target="_blank" rel="noopener">More Claude-edited reels</a>
+</section>
+
+<section id="web">
+<h2>AI Websites &amp; Apps</h2>
+<div class="web">
+<iframe src="cocoa-royale/index.html" title="Cocoa Royale website, live preview"></iframe>
+<h3>Cocoa Royale</h3>
+<p>A premium chocolate brand website, designed and built by me with AI. Scroll inside the preview to explore it.</p>
+<a class="more" href="cocoa-royale/index.html" target="_blank" rel="noopener">Open the full website</a>
+</div>
+</section>
+
+<section>
+<h2>Experience</h2>
+<div class="job">
+<div class="when">Dec 2026 – present · Remote</div>
+<h3>AI Video Creator &amp; Editor</h3>
+<div class="org">Voeux, car-audio brand</div>
+<p>AI Reels and video edits for the brand's Instagram.</p>
+<a href="https://www.instagram.com/voeux_in" target="_blank" rel="noopener" style="display:inline-block;margin-top:10px;font-weight:600;font-size:14px">See Voeux on Instagram</a>
+</div>
+<div class="job">
+<div class="when">Dec 2026 – present · Amravati</div>
+<h3>Video Editor &amp; Claude Animator</h3>
+<div class="org">Shri Vishwagovind Ayurvedic Clinic</div>
+<p>Manual video editing and an animated series made with Claude.</p>
+<a href="#edit" style="display:inline-block;margin-top:10px;font-weight:600;font-size:14px">See clinic work</a>
+</div>
+<div class="job">
+<div class="when">Present</div>
+<h3>Reels &amp; Carousel Creator</h3>
+<div class="org">Zoya Beauty Zone, beauty parlour</div>
+<p>Reels and carousel posts for the parlour's Instagram page.</p>
+<a href="https://www.instagram.com/zoyabeautyzone" target="_blank" rel="noopener" style="display:inline-block;margin-top:10px;font-weight:600;font-size:14px">See Zoya Beauty Zone on Instagram</a>
+</div>
+</section>
+
+<div class="soc">
+<a href="mailto:khandarksha01@gmail.com" aria-label="Email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+<a href="https://linkedin.com/in/daraksha-anam-364a2a39b" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+<a href="https://www.freelancer.com/u/darakhsha1" target="_blank" rel="noopener" aria-label="Freelancer.com">F</a>
+</div>
+<p class="mail">khandarksha01@gmail.com</p>
+<footer>© 2026 Daraksha Anam</footer>
+</main>
+<script>
+{
+const play='<span class="pl"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20"/></svg></span>';
+const D='https://drive.google.com/file/d/';
+const card=([t,tag,bg,fg,url,img])=>`<a class="vc" href="${url}" target="_blank" rel="noopener"><div class="vt" style="background:${bg}">${img?`<img src="images/${img}" alt="" loading="lazy">`:''}<span class="tg" style="color:${fg}">${tag}</span>${play}</div><div class="vn">${t}</div></a>`;
+document.getElementById('g1').innerHTML=[
+['AI intro reel','AI reel','#5a2350','#f6cfe3',D+'1JpiDOZrKxKuIl5-2Y-NBYGNxRxUIoWYs/view','t-intro.jpg'],
+['Healthcare app ad','AI ad','#3b2370','#d9cbf5',D+'1_Hri9AfYkZexRUmu9EcGilHaNYSwmmWs/view','t-healthcare.jpg'],
+['Voeux GTA-theme reel, product shown exactly as it is','Voeux','#23395c','#c8dbf5',D+'1wjk1LyJjKlv_EobsN-Gb7MlPvAMd7ZpY/view','t-gta.jpg'],
+['Chocolate ASMR video','AI video','#4a2f22','#f2d8c8',D+'1kJpDEiywtPTfTIY41UdyzjxjCVWUBZu5/view','t-chocolate.jpg']].map(card).join('');
+document.getElementById('g2').innerHTML=[
+['Rasayan Chikitsa animation','Claude','#5a2f3a','#f2d2d9',D+'1evoDnV2nrqTKGxwBp27PqV_Tf3lrM3Mk/view','t-rasayan.jpg'],
+['Chyavanprash making','Claude','#4a2f5e','#e2d0f0',D+'1uD-LukDJw1QoXBsvV6JDGZPJAqxcMUHt/view','t-chyavanprash.jpg'],
+['Amla murabba reel','Claude','#2e3f5a','#cfdcf0',D+'1-KT5R2yQ-_RkRTkbcvjxa-pdkPhVg5Hl/view','t-amla.jpg'],
+['Claude animation series','Claude','#3d2a52','#ddd0ee',D+'1r_e6qz4dAHLCfqFwZNk82MSH_mY574f5/view','t-claude-series.jpg']].map(card).join('');
+}
+</script>
+</body>
+</html>
