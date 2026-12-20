@@ -2,4 +2,4 @@
 
 AI Video Creator · AI Video Editor · AI Web Developer
 
-Live: https://khandarksha01-ctrl.github.io/portfolio/
+Live: https://daraksha-anam.vercel.app/
